@@ -1,0 +1,25 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Entorno
+.env
+backend/.env
+
+# Temporales del pipeline
+backend/temp/
+backend/output/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store
+*.swp
+
+# IDEs
+.vscode/
+.idea/
